@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Govee Applet
+Comment=Control Govee lights from the COSMIC panel
+Type=Application
+Icon=display-brightness-symbolic
+Exec=cosmic-govee-applet
+Terminal=false
+StartupNotify=true
+Categories=COSMIC
+Keywords=COSMIC;Govee;Lights
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicHoverPopup=Auto
+MimeType=
